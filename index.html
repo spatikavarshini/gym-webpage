@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronCore Fitness | Build Your Legacy</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo"><i class="fas fa-dumbbell"></i> IronCore</div>
+        
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#trainers">Team</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#membership">Plans</a></li>
+            <li><a href="#bmi">BMI</a></li>
+            <li><a href="#contact" class="btn join-nav-btn">Join Now</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>Forge Your <br><span>Greatness</span></h1>
+        <p>State-of-the-art equipment, expert trainers, and a community driven by results.</p>
+        <a href="#membership" class="btn">View Plans</a>
+    </section>
+
+    <section id="facilities">
+        <div class="center-wrapper">
+            <h2 class="section-title">Our Facilities</h2>
+        </div>
+        <div class="grid-container">
+            <div class="facility-card">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1000&auto=format&fit=crop" alt="Weights">
+                <div class="facility-info"><h3>Free Weights</h3></div>
+            </div>
+            <div class="facility-card">
+                <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=1000&auto=format&fit=crop" alt="Cardio">
+                <div class="facility-info"><h3>Cardio Theater</h3></div>
+            </div>
+            <div class="facility-card">
+                <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1000&auto=format&fit=crop" alt="Crossfit">
+                <div class="facility-info"><h3>Crossfit Area</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trainers" class="dark-bg">
+        <div class="center-wrapper">
+            <h2 class="section-title">Expert Trainers</h2>
+        </div>
+        <div class="grid-container">
+            <div class="trainer-card">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800" alt="Trainer 1">
+                </div>
+                <h3>Alex "The Rock"</h3>
+                <p>Strength Coach</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="trainer-card">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1611672585731-fa10603fb9e0?auto=format&fit=crop&w=800" alt="Trainer 2">
+                </div>
+                <h3>Sarah Connor</h3>
+                <p>HIIT Specialist</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="trainer-card">
+                <div class="trainer-img">
+                    <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=800" alt="Trainer 3">
+                </div>
+                <h3>Mike Tyson</h3>
+                <p>Boxing Coach</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule">
+        <div class="center-wrapper">
+            <h2 class="section-title">Weekly Schedule</h2>
+            <div class="schedule-tabs">
+                <button class="tab-btn active" onclick="openDay(event, 'Mon')">Monday</button>
+                <button class="tab-btn" onclick="openDay(event, 'Tue')">Tuesday</button>
+                <button class="tab-btn" onclick="openDay(event, 'Wed')">Wednesday</button>
+            </div>
+        
+            <div id="Mon" class="tab-content active-tab">
+                <div class="class-item">06:00 AM - <span><i class="fas fa-running"></i> Cardio</span></div>
+                <div class="class-item">05:00 PM - <span><i class="fas fa-fist-raised"></i> Boxing</span></div>
+                <div class="class-item">07:00 PM - <span><i class="fas fa-fire"></i> HIIT</span></div>
+            </div>
+        
+            <div id="Tue" class="tab-content">
+                <div class="class-item">07:00 AM - <span><i class="fas fa-spa"></i> Yoga</span></div>
+                <div class="class-item">06:00 PM - <span><i class="fas fa-dumbbell"></i> Lifting</span></div>
+            </div>
+        
+            <div id="Wed" class="tab-content">
+                <div class="class-item">06:00 AM - <span><i class="fas fa-heartbeat"></i> Crossfit</span></div>
+                <div class="class-item">08:00 PM - <span><i class="fas fa-music"></i> Zumba</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="dark-bg">
+        <div class="center-wrapper">
+            <h2 class="section-title">Services</h2>
+        </div>
+        <div class="services-container">
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-user-friends"></i></div>
+                <h3>Personal Training</h3>
+                <p>1-on-1 coaching tailored to your specific body type and fitness goals.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-users"></i></div>
+                <h3>Group Classes</h3>
+                <p>From high-intensity HIIT to calming Yoga, join our community classes.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-apple-alt"></i></div>
+                <h3>Nutrition Plans</h3>
+                <p>Fuel your body right. Get custom meal plans designed by nutritionists.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="parallax">
+        <div class="center-wrapper">
+            <h2 class="section-title">Success Stories</h2>
+            <div class="testimonial-box">
+                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                <p id="testimonial-text">"IronCore changed my life. I lost 20kg in 6 months!"</p>
+                <h4 id="testimonial-name">- Sarah Conner</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="membership">
+        <div class="center-wrapper">
+            <h2 class="section-title">Membership Plans</h2>
+        </div>
+        <div class="pricing-table">
+            <div class="plan">
+                <h3>Starter</h3>
+                <div class="price">$29<span>/mo</span></div>
+                <ul class="features-list">
+                    <li><i class="fas fa-check"></i> Gym Access (Off-Peak)</li>
+                    <li><i class="fas fa-check"></i> Locker Room Access</li>
+                    <li><i class="fas fa-check"></i> Free Wifi</li>
+                    <li class="inactive"><i class="fas fa-times"></i> Group Classes</li>
+                </ul>
+                <button class="btn plan-btn" data-plan="Starter">Select Plan</button>
+            </div>
+
+            <div class="plan popular">
+                <div class="badge">MOST POPULAR</div>
+                <h3>Pro Athlete</h3>
+                <div class="price">$59<span>/mo</span></div>
+                <ul class="features-list">
+                    <li><i class="fas fa-check"></i> 24/7 Gym Access</li>
+                    <li><i class="fas fa-check"></i> All Group Classes</li>
+                    <li><i class="fas fa-check"></i> 1 Free PT Session</li>
+                    <li><i class="fas fa-check"></i> Sauna Access</li>
+                </ul>
+                <button class="btn plan-btn" data-plan="Pro Athlete">Select Plan</button>
+            </div>
+
+            <div class="plan">
+                <h3>Elite</h3>
+                <div class="price">$99<span>/mo</span></div>
+                <ul class="features-list">
+                    <li><i class="fas fa-check"></i> 24/7 VIP Access</li>
+                    <li><i class="fas fa-check"></i> Unlimited Classes</li>
+                    <li><i class="fas fa-check"></i> Weekly PT Sessions</li>
+                    <li><i class="fas fa-check"></i> Nutrition Plan Included</li>
+                </ul>
+                <button class="btn plan-btn" data-plan="Elite">Select Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="bmi" class="dark-bg">
+        <div class="center-wrapper">
+            <h2 class="section-title">BMI Calculator</h2>
+            <p style="margin-bottom: 20px;">Assess your health status by calculating your body mass index.</p>
+            
+            <div class="bmi-container">
+                <div class="bmi-form">
+                    <div class="input-group">
+                        <label>Height (cm)</label>
+                        <input type="number" id="height" placeholder="180">
+                    </div>
+                    <div class="input-group">
+                        <label>Weight (kg)</label>
+                        <input type="number" id="weight" placeholder="75">
+                    </div>
+                    <button class="btn" id="calculate-btn" style="width: 100%;">Calculate BMI</button>
+                    <div id="bmi-result" class="result-box"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="center-wrapper">
+            <h2 class="section-title">Contact Us</h2>
+        </div>
+        <div class="contact-container">
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message Sent Successfully!');">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-footer">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2024 IronCore Fitness. All Rights Reserved.</p>
+    </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Join <span id="modal-plan-name">IronCore</span></h2>
+            <p>Fill out this form to start your membership.</p>
+            <form>
+                <input type="text" placeholder="Full Name" class="modal-input">
+                <input type="email" placeholder="Email Address" class="modal-input">
+                <button type="button" class="btn" onclick="alert('Welcome to the club!'); document.getElementById('modal').style.display='none';">Confirm Membership</button>
+            </form>
+        </div>
+    </div>
+
+    <button id="backToTop" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
